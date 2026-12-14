@@ -1,0 +1,4 @@
+SHA-256 de los archivos locales de coordenadas de la Fase 1 (no del servidor CITIES)
+348f670661a62880bb0ddcda1965534a8f37e797d00e0f3402b200e4c76cd1bd  datos/wg59_xy.txt
+2f49e912ddbade62402341c2e5149783453ad0daf4e2204230d021fc6f51ca33  datos/uscap_xy.txt
+36c2ff983567063e5d46169f20ef830c5887e125c91b3dae841adf34ec9673ca  datos/sgb128_xy.txt
